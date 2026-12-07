@@ -28,7 +28,7 @@
     <Application Id="NovelSpine" Executable="novelspine-desktop.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
         DisplayName="{{DISPLAY_NAME}}"
-        Description="Turn PDFs and ebooks into narrated audiobooks, entirely on your PC."
+        Description="Convert PDF novels to readable markdown and chapter-marked audiobooks. Play back in-app with synced text, chapters, and resume."
         BackgroundColor="#0d0d18"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">
